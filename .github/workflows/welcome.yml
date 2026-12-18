@@ -9,7 +9,7 @@ jobs:
     name: Post welcome comment
     runs-on: ubuntu-latest
     steps:
-      - run: gh pr comment "$PR_URL" --body "Welcome to the repository. This is a fun exercice!"
+      - run: gh pr comment "$PR_URL" --body 'Welcome to the repository.<br><br><img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDk0OW9mMm40M2I0am8zM3JtenRvdXF4djByZmNuNWNtNHgzYmt0cCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/y4nk5bgwpWL6T5Ax9y/giphy.gif" width="400" alt="demo" />'
         env:
           GITHUB_TOKEN: ${{  secrets.GITHUB_TOKEN  }}
           PR_URL: ${{  github.event.pull_request.html_url  }}
